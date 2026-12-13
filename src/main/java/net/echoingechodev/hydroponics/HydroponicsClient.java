@@ -3,6 +3,7 @@ package net.echoingechodev.hydroponics;
 import net.createmod.ponder.foundation.PonderIndex;
 import net.echoingechodev.hydroponics.fluids.ModFluids;
 import net.echoingechodev.hydroponics.ponders.ModPonders;
+import net.echoingechodev.hydroponics.ponders.PonderCompat;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.ItemBlockRenderTypes;
 import net.minecraft.client.renderer.RenderType;
@@ -40,7 +41,7 @@ public class HydroponicsClient {
         ItemBlockRenderTypes.setRenderLayer(ModFluids.NUTRIENT_WATER_FLOWING.get(), RenderType.translucent());
 
         if (isPonderLoaded || isCreateLoaded) {
-            PonderIndex.addPlugin(new ModPonders());
+            PonderCompat.register();
         }
     }
 }

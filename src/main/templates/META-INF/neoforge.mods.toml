@@ -104,7 +104,7 @@ A mod that introduces a hydroponic planting system to Minecraft.
 
 [[dependencies."${mod_id}"]]
     modId="compost"
-    type="required"
+    type="optional"
     # This version range declares a minimum of the current minecraft version up to but not including the next major version
     versionRange="[3.0.3,)"
     ordering="NONE"
@@ -112,7 +112,7 @@ A mod that introduces a hydroponic planting system to Minecraft.
 
 [[dependencies."${mod_id}"]]
     modId="ponder"
-    type="required"
+    type="optional"
     # This version range declares a minimum of the current minecraft version up to but not including the next major version
     versionRange="[1.0.82,)"
     ordering="NONE"

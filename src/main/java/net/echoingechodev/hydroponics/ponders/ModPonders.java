@@ -4,6 +4,7 @@ import net.createmod.ponder.api.registration.PonderPlugin;
 import net.createmod.ponder.api.registration.PonderSceneRegistrationHelper;
 import net.createmod.ponder.api.registration.PonderTagRegistrationHelper;
 import net.createmod.ponder.api.registration.SharedTextRegistrationHelper;
+import net.createmod.ponder.foundation.PonderIndex;
 import net.echoingechodev.hydroponics.blocks.ModBlocks;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
@@ -11,6 +12,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Blocks;
 
 import static net.echoingechodev.hydroponics.Hydroponics.MODID;
+
 
 public class ModPonders implements PonderPlugin {
 
@@ -47,3 +49,4 @@ public class ModPonders implements PonderPlugin {
         PonderPlugin.super.registerSharedText(helper);
     }
 }
+
