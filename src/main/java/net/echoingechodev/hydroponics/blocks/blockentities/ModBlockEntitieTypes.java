@@ -1,13 +1,13 @@
 package net.echoingechodev.hydroponics.blocks.blockentities;
 
+import net.echoingechodev.hydroponics.blocks.FluidChuteBlock;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 import static net.echoingechodev.hydroponics.Hydroponics.MODID;
-import static net.echoingechodev.hydroponics.blocks.ModBlocks.HYDROPONIC_PLANTER_BLOCK;
-import static net.echoingechodev.hydroponics.blocks.ModBlocks.HYDROPONIC_TOWER_BLOCK;
+import static net.echoingechodev.hydroponics.blocks.ModBlocks.*;
 
 public class ModBlockEntitieTypes {
 
@@ -38,6 +38,21 @@ public class ModBlockEntitieTypes {
                             // A vararg of blocks that can have this block entity.
                             // This assumes the existence of the referenced blocks as DeferredBlock<Block>s.
                             HYDROPONIC_PLANTER_BLOCK.get()
+
+                    )
+                    // Build using null; vanilla does some datafixer shenanigans with the parameter that we don't need.
+                    .build(null)
+    );
+
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<FluidChuteBlockEntity>> FLUID_CHUTE_ENTITY_TYPE = BLOCK_ENTITY_TYPES.register(
+            "fluid_chute_be",
+            // The block entity type, created using a builder.
+            () -> BlockEntityType.Builder.of(
+                            // The supplier to use for constructing the block entity instances.
+                            FluidChuteBlockEntity::new,
+                            // A vararg of blocks that can have this block entity.
+                            // This assumes the existence of the referenced blocks as DeferredBlock<Block>s.
+                            FLUID_CHUTE_BLOCK.get()
 
                     )
                     // Build using null; vanilla does some datafixer shenanigans with the parameter that we don't need.

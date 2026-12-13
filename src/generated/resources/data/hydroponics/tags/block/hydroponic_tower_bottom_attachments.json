@@ -1,5 +1,6 @@
 {
   "values": [
-    "hydroponics:hydroponic_tower_block"
+    "hydroponics:hydroponic_tower_block",
+    "hydroponics:fluid_chute_block"
   ]
 }

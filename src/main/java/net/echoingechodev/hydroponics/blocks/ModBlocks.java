@@ -33,6 +33,9 @@ public class ModBlocks {
     public static final DeferredBlock<HydroponicPlanterBlock> HYDROPONIC_PLANTER_BLOCK = registerBlockWithItem("hydroponic_planter_block",
             () -> new HydroponicPlanterBlock(BlockBehaviour.Properties.of().noOcclusion().strength(3f, 3f).sound(SoundType.COPPER)));
 
+    public static final DeferredBlock<FluidChuteBlock> FLUID_CHUTE_BLOCK = registerBlockWithItem("fluid_chute_block",
+            () -> new FluidChuteBlock(BlockBehaviour.Properties.of().noOcclusion().strength(3f, 3f).sound(SoundType.COPPER)));
+
     public static final Supplier<LiquidBlock> NUTRIENT_WATER_BLOCK = BLOCKS.register("nutrient_water_block", () ->
             new LiquidBlock(NUTRIENT_WATER.get(), BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED)
                     .replaceable().liquid().noCollission().pushReaction(PushReaction.DESTROY).strength(100.0F).noLootTable()));

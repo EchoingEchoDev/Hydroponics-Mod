@@ -39,6 +39,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
     protected void generate() {
         dropSelf(ModBlocks.HYDROPONIC_TOWER_BLOCK.get());
         dropSelf(ModBlocks.HYDROPONIC_PLANTER_BLOCK.get());
+        dropSelf(ModBlocks.FLUID_CHUTE_BLOCK.get());
         add(ModBlocks.SALTPETER_ORE.get(), createOreDrops(ModBlocks.SALTPETER_ORE.get(), ModItems.SALTPETER.get(), 2f, 4f));
         add(ModBlocks.NETHER_SALTPETER_ORE.get(), createOreDrops(ModBlocks.NETHER_SALTPETER_ORE.get(), ModItems.SALTPETER.get(), 2f, 4f));
     }

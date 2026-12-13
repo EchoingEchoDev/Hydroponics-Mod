@@ -1,8 +1,10 @@
 package net.echoingechodev.hydroponics.jade;
 
 
+import net.echoingechodev.hydroponics.blocks.FluidChuteBlock;
 import net.echoingechodev.hydroponics.blocks.HydroponicPlanterBlock;
 import net.echoingechodev.hydroponics.blocks.HydroponicTowerBlock;
+import net.echoingechodev.hydroponics.blocks.blockentities.FluidChuteBlockEntity;
 import net.echoingechodev.hydroponics.blocks.blockentities.HydroponicPlanterEntity;
 import net.echoingechodev.hydroponics.blocks.blockentities.HydroponicTowerEntity;
 import snownee.jade.api.IWailaClientRegistration;
@@ -18,6 +20,7 @@ public class HydroponicsJadePlugin implements IWailaPlugin {
 
         registration.registerBlockDataProvider(HydroponicsComponentProvider.INSTANCE, HydroponicTowerEntity.class);
         registration.registerBlockDataProvider(HydroponicsComponentProvider.INSTANCE, HydroponicPlanterEntity.class);
+        registration.registerBlockDataProvider(HydroponicsComponentProvider.INSTANCE, FluidChuteBlockEntity.class);
     }
 
     @Override
@@ -25,5 +28,6 @@ public class HydroponicsJadePlugin implements IWailaPlugin {
 
         registration.registerBlockComponent(HydroponicsComponentProvider.INSTANCE, HydroponicTowerBlock.class);
         registration.registerBlockComponent(HydroponicsComponentProvider.INSTANCE, HydroponicPlanterBlock.class);
+        registration.registerBlockComponent(HydroponicsComponentProvider.INSTANCE, FluidChuteBlock.class);
     }
 }

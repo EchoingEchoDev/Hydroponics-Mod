@@ -18,5 +18,11 @@ public class ModCapabilities {
                 ModBlockEntitieTypes.HYDROPONIC_TOWER_ENTITY_TYPE.get(),
                 (blockEntity, side) -> blockEntity.getFluidHandler(side)
         );
+
+        event.registerBlockEntity(
+                Capabilities.FluidHandler.BLOCK,
+                ModBlockEntitieTypes.FLUID_CHUTE_ENTITY_TYPE.get(),
+                (blockEntity, side) -> blockEntity.getFluidHandler(side)
+        );
     }
 }

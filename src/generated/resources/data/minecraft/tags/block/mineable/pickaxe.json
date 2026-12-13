@@ -3,6 +3,7 @@
     "hydroponics:saltpeter_ore",
     "hydroponics:nether_saltpeter_ore",
     "hydroponics:hydroponic_tower_block",
-    "hydroponics:hydroponic_planter_block"
+    "hydroponics:hydroponic_planter_block",
+    "hydroponics:fluid_chute_block"
   ]
 }

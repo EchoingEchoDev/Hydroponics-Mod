@@ -26,7 +26,8 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.HYDROPONIC_TOWER_BLOCK.get());
 
         tag(ModTags.Blocks.HYDROPONIC_TOWER_BOTTOM_ATTACHMENTS)
-                .add(ModBlocks.HYDROPONIC_TOWER_BLOCK.get());
+                .add(ModBlocks.HYDROPONIC_TOWER_BLOCK.get())
+                .add(ModBlocks.FLUID_CHUTE_BLOCK.get());
 
         tag(Tags.Blocks.ORES)
                 .add(ModBlocks.SALTPETER_ORE.get())
@@ -36,7 +37,8 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.SALTPETER_ORE.get())
                 .add(ModBlocks.NETHER_SALTPETER_ORE.get())
                 .add(ModBlocks.HYDROPONIC_TOWER_BLOCK.get())
-                .add(ModBlocks.HYDROPONIC_PLANTER_BLOCK.get());
+                .add(ModBlocks.HYDROPONIC_PLANTER_BLOCK.get())
+                .add(ModBlocks.FLUID_CHUTE_BLOCK.get());
 
         tag(BlockTags.NEEDS_STONE_TOOL)
                 .add(ModBlocks.SALTPETER_ORE.get())
@@ -55,14 +57,17 @@ public class ModBlockTagProvider extends BlockTagsProvider {
         // Create tags
         tag(AllTags.AllBlockTags.FAN_TRANSPARENT.tag)
                 .add(ModBlocks.HYDROPONIC_TOWER_BLOCK.get())
-                .add(ModBlocks.HYDROPONIC_PLANTER_BLOCK.get());
+                .add(ModBlocks.HYDROPONIC_PLANTER_BLOCK.get())
+                .add(ModBlocks.FLUID_CHUTE_BLOCK.get());
 
         tag(AllTags.AllBlockTags.WRENCH_PICKUP.tag)
                 .add(ModBlocks.HYDROPONIC_TOWER_BLOCK.get())
-                .add(ModBlocks.HYDROPONIC_PLANTER_BLOCK.get());
+                .add(ModBlocks.HYDROPONIC_PLANTER_BLOCK.get())
+                .add(ModBlocks.FLUID_CHUTE_BLOCK.get());
 
         tag(AllTags.AllBlockTags.NON_HARVESTABLE.tag)
                 .add(ModBlocks.HYDROPONIC_TOWER_BLOCK.get())
-                .add(ModBlocks.HYDROPONIC_PLANTER_BLOCK.get());
+                .add(ModBlocks.HYDROPONIC_PLANTER_BLOCK.get())
+                .add(ModBlocks.FLUID_CHUTE_BLOCK.get());
     }
 }

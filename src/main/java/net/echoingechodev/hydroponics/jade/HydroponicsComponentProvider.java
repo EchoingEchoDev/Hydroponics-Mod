@@ -1,5 +1,6 @@
 package net.echoingechodev.hydroponics.jade;
 
+import net.echoingechodev.hydroponics.blocks.blockentities.FluidChuteBlockEntity;
 import net.echoingechodev.hydroponics.blocks.blockentities.HydroponicPlanterEntity;
 import net.echoingechodev.hydroponics.blocks.blockentities.HydroponicTowerEntity;
 import net.minecraft.nbt.CompoundTag;
@@ -79,6 +80,17 @@ public enum HydroponicsComponentProvider implements IBlockComponentProvider, ISe
             } else {
                 compoundTag.put("TankFluid", fluid.save(blockAccessor.getLevel().registryAccess()));
                 compoundTag.putInt("TankCapacity", tower.getTank().getCapacity());
+            }
+
+        }
+        if (blockAccessor.getBlockEntity() instanceof  FluidChuteBlockEntity fluidChuteBlockEntity) {
+            FluidStack fluid = fluidChuteBlockEntity.getTank().getFluid();
+            if (fluid.isEmpty()) {
+                //compoundTag.put("TankFluid", FluidStack.EMPTY);
+                compoundTag.putInt("TankCapacity", fluidChuteBlockEntity.getTank().getCapacity());
+            } else {
+                compoundTag.put("TankFluid", fluid.save(blockAccessor.getLevel().registryAccess()));
+                compoundTag.putInt("TankCapacity", fluidChuteBlockEntity.getTank().getCapacity());
             }
 
         }

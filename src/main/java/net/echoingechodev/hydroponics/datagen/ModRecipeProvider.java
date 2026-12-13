@@ -52,6 +52,15 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .unlockedBy("has_copper_ingot", has(Items.COPPER_INGOT))
                 .save(recipeOutput);
 
+        // Fluid Chute
+        ShapedRecipeBuilder.shaped(RecipeCategory.REDSTONE, ModBlocks.FLUID_CHUTE_BLOCK.get())
+                .pattern("I I")
+                .pattern("I I")
+                .pattern("I I")
+                .define('I', Items.COPPER_INGOT)
+                .unlockedBy("has_copper_ingot", has(Items.COPPER_INGOT))
+                .save(recipeOutput);
+
         // Nutrient Water - no modded items
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.NUTRIENT_WATER_BUCKET.get())
                 .requires(Items.WATER_BUCKET)

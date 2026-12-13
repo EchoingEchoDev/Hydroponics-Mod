@@ -1,6 +1,7 @@
 package net.echoingechodev.hydroponics;
 
 import com.mojang.logging.LogUtils;
+import net.echoingechodev.hydroponics.blocks.blockentities.FluidChuteBlockEntity;
 import net.echoingechodev.hydroponics.blocks.blockentities.HydroponicPlanterEntity;
 import net.echoingechodev.hydroponics.blocks.blockentities.HydroponicTowerEntity;
 import net.minecraft.core.registries.Registries;
@@ -45,7 +46,7 @@ public class Hydroponics {
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> CREATIVE_TAB = CREATIVE_MODE_TABS.register("hydroponics_tab", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.hydroponics")) //The language key for the title of your CreativeModeTab
             .withTabsBefore(CreativeModeTabs.COMBAT)
-            .icon(() -> COMPOST.get().getDefaultInstance())
+            .icon(() -> HYDROPONIC_PLANTER_BLOCK.get().asItem().getDefaultInstance())
             .displayItems((parameters, output) -> {
                 output.accept(COMPOST.get());
                 output.accept(SALTPETER.get());
@@ -55,6 +56,7 @@ public class Hydroponics {
                 output.accept(NUTRIENT_WATER_BUCKET.get());
                 output.accept(HYDROPONIC_TOWER_BLOCK.get());
                 output.accept(HYDROPONIC_PLANTER_BLOCK.get());
+                output.accept(FLUID_CHUTE_BLOCK.get());
             }).build());
 
     // The constructor for the mod class is the first code that is run when your mod is loaded.
@@ -86,6 +88,7 @@ public class Hydroponics {
         if (Config.SPEC.isLoaded()) {
             HydroponicPlanterEntity.updateFromConfig();
             HydroponicTowerEntity.updateFromConfig();
+            FluidChuteBlockEntity.updateFromConfig();
         }
     }
 

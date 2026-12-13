@@ -21,6 +21,18 @@ public class Config {
             .comment("How many ticks it takes for a Hydroponic Tower Block to perform one operation.")
             .defineInRange("hydroponic_tower_tickrate", 4, 1, Integer.MAX_VALUE);
 
+    public static final ModConfigSpec.IntValue FLUID_CHUTE_FILLCAPACITY = BUILDER
+            .comment("How much fluid a Fluid Chute can store in itself. (Measured in millibuckets)")
+            .defineInRange("fluid_chute_fillcapacity", 4000, 1000, Integer.MAX_VALUE);
+
+    public static final ModConfigSpec.IntValue FLUID_CHUTE_TRANSFERRATE = BUILDER
+            .comment("How much fluid a Fluid Chute can transfer in one operation. (Measured in millibuckets)")
+            .defineInRange("fluid_chute_transferrate", 1000, 0, Integer.MAX_VALUE);
+
+    public static final ModConfigSpec.IntValue FLUID_CHUTE_TICKRATE = BUILDER
+            .comment("How many ticks it takes for a Fluid Chute to perform one operation.")
+            .defineInRange("fluid_chute_tickrate", 4, 1, Integer.MAX_VALUE);
+
     public static final ModConfigSpec.IntValue HYDROPONIC_PLANTER_FILLCAPACITY = BUILDER
             .comment("How much fluid a Hydroponic Planter Block can store in itself. (Measured in millibuckets)")
             .defineInRange("hydroponic_planter_fillcapacity", 4000, 1000, Integer.MAX_VALUE);
