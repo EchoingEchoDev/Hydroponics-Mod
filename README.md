@@ -6,7 +6,7 @@ A Minecraft mod that introduces hydroponic farming.
 Download
 =======
 You can download the mod for Neoforge 1.21.1 from Modrinth:
-![Modpage]()
+[Modpage](https://modrinth.com/project/YK2q9N9A)
 
 Features
 ============
